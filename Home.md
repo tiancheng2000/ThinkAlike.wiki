@@ -9,6 +9,6 @@ Welcome to the **ThinkAlike** wiki!
 - [How to make your Android projects more portable to Windows/MacOS (and vice versa)](http://www.codeproject.com/Articles/749481/How-to-make-your-Android-projects-more-portable-to#env)
 
 ##TODO##
-- [ ] new article about [ThinkAlike#AQIService](https://github.com/tiancheng2000/ThinkAlike/tree/AQIService)
-- [ ] participants recruitment
+- [ ] documentation: new article about [ThinkAlike#AQIService](https://github.com/tiancheng2000/ThinkAlike/tree/AQIService)
+- [ ] participants recruitment!
 - [ ] resources/assets handling, inc. I18N --> move to generic modules
